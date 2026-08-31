@@ -32,4 +32,4 @@ A API possui as seguintes funcionalidades:
 Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/latorraca77/api-connect-nome-sobrenome.git
